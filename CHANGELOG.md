@@ -1,3 +1,6 @@
+**Version 1.8.1** *November 28, 2026*
+- Added a privacy manifest.
+
 **Version 1.8.0** *September 13, 2026*
 - Synchronized timer state and property storage to prevent concurrent pause/resume/invalidation from unbalancing the dispatch source.
 - Made invalidation idempotent and reentrant, including cancellation before the first start. Cancelled instances cannot restart.
